@@ -1,0 +1,14 @@
+[theme]
+primaryColor = "#1e3a5f"
+backgroundColor = "#f6f8fc"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#1e3a5f"
+font = "sans serif"
+
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = true
+
+[logger]
+level = "info"
